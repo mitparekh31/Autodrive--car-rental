@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: autodrive_app12
+    container_name: autodrive_app122
     ports:
       - "8000:8000"
     environment:
